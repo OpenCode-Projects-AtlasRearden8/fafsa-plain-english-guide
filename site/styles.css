@@ -1,0 +1,54 @@
+/* FAFSA Plain-English Guide - Static Site CSS */
+:root {
+  --primary: #2d5aa0;
+  --secondary: #4a90d9;
+  --accent: #d0021b;
+  --light: #f5f5f5;
+  --dark: #2c3e50;
+  --text: #333333;
+  --success: #27ae60;
+}
+
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: var(--text); background: #fff; max-width: 800px; margin: 0 auto; padding: 2rem; }
+h1, h2, h3 { color: var(--dark); margin-top: 2rem; margin-bottom: 1rem; }
+a { color: var(--primary); text-decoration: none; }
+a:hover { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+
+/* Header */
+header { border-bottom: 4px solid var(--primary); padding-bottom: 1rem; margin-bottom: 2rem; }
+header h1 { font-size: 2rem; }
+header .subtitle { color: var(--secondary); font-size: 1.1rem; margin-top: 0.5rem; }
+header .credit { color: var(--accent); font-size: 0.8rem; margin-top: 0.5rem; display: block; }
+
+/* Navigation */
+nav { margin-bottom: 2rem; }
+nav ul { list-style: none; }
+nav li { display: inline; margin-right: 2rem; }
+nav a { font-weight: 500; }
+nav a:hover { text-decoration: underline; }
+
+/* Breadcrumb */
+.breadcrumb { margin-bottom: 1rem; color: var(--secondary); font-size: 0.9rem; }
+.breadcrumb a { color: var(--secondary); }
+.breadcrumb a:hover { color: var(--accent); }
+
+/* Main content */
+main p { margin-bottom: 1rem; }
+main ul, main ol { margin-bottom: 1rem; padding-left: 2rem; }
+main table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
+main th, main td { border: 1px solid #ddd; padding: 0.75rem; text-align: left; }
+main th { background: #f8f8f8; }
+main code { background: #f4f4f4; padding: 0.2rem 0.4rem; border-radius: 3px; }
+main blockquote { padding: 0.5rem 1rem; margin: 1rem 0; border-left: 4px solid var(--primary); color: var(--secondary); }
+main pre { background: #f4f4f4; padding: 1rem; border-radius: 5px; overflow-x: auto; }
+
+/* Footer */
+footer { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #ddd; font-size: 0.8rem; color: #666; }
+
+/* Forms & lists */
+ul.checklist { list-style: none; }
+ul.checklist li { padding: 0.5rem 0; border-bottom: 1px solid #eee; }
+ul.checklist li:last-child { border-bottom: none; }
